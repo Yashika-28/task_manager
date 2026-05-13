@@ -222,9 +222,14 @@ export default function AuthPage({ mode }) {
             </form>
 
             {isLogin && (
-              <p className="text-[11px] text-center mt-4" style={{ color: 'rgba(255,255,255,0.2)' }}>
-                Demo: <span style={{ color: 'rgba(255,255,255,0.4)', fontFamily: 'monospace' }}>admin@taskflow.dev</span> / <span style={{ color: 'rgba(255,255,255,0.4)', fontFamily: 'monospace' }}>admin123</span>
-              </p>
+              <div className="text-[11px] text-center mt-4" style={{ color: 'rgba(255,255,255,0.2)' }}>
+                <div>
+                  Admin: <span style={{ color: 'rgba(255,255,255,0.4)', fontFamily: 'monospace' }}>admin@taskflow.dev</span> / <span style={{ color: 'rgba(255,255,255,0.4)', fontFamily: 'monospace' }}>admin123</span>
+                </div>
+                <div className="mt-1">
+                  Member: <span style={{ color: 'rgba(255,255,255,0.4)', fontFamily: 'monospace' }}>soninishu2720@gmail.com</span> / <span style={{ color: 'rgba(255,255,255,0.4)', fontFamily: 'monospace' }}>@Soni69</span>
+                </div>
+              </div>
             )}
           </div>
 
